@@ -1,4 +1,4 @@
-# KIRIEMON
+# kakujo-QR
 
 入力した文字をQRコードに変換するサイト。
 KIRIEMON用に設計されています。
